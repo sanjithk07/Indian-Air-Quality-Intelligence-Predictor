@@ -1,8 +1,0 @@
-Air pollution levels vary significantly across Indian cities and over time.
-Historical air quality data needs to be analysed to identify pollution patterns and trends.
-Relationships between major air pollutants and PM2.5 concentrations need to be examined.
-Predicting next-day PM2.5 concentrations using historical air quality measurements is a key challenge.
-Classifying air pollution into severity levels helps understand the extent of pollution.
-A data-driven approach is needed to analyse pollution patterns, develop predictive models and evaluate their performance.
-
-Dataset - https://airquality.xkdr.org/
